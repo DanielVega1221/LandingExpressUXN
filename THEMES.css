@@ -1,0 +1,192 @@
+/* ============================================
+   EJEMPLOS DE PERSONALIZACIÓN
+   ============================================
+   
+   Copia y pega estos snippets en src/index.css
+   para cambiar rápidamente el tema de tu landing
+============================================ */
+
+/* ------------------------------------------------
+   TEMA 1: ELECTRIC GREEN (Matrix vibes)
+   ------------------------------------------------ */
+/*
+:root {
+  --electric: #00FF88;
+  --electric-dim: #00CC66;
+  --accent: #FFD700;
+  --accent-dim: #CCAA00;
+  --shadow: #0D1117;
+  --shadow-light: #1A1F26;
+  --shadow-lighter: #252C35;
+}
+*/
+
+/* ------------------------------------------------
+   TEMA 2: PURPLE HAZE (Vaporwave)
+   ------------------------------------------------ */
+/*
+:root {
+  --electric: #B537F2;
+  --electric-dim: #9020D0;
+  --accent: #FF6EC7;
+  --accent-dim: #E055B0;
+  --shadow: #1A0B2E;
+  --shadow-light: #2A1B3E;
+  --shadow-lighter: #3A2B4E;
+}
+*/
+
+/* ------------------------------------------------
+   TEMA 3: ORANGE CRUSH (Sunset)
+   ------------------------------------------------ */
+/*
+:root {
+  --electric: #FF6B35;
+  --electric-dim: #E05528;
+  --accent: #F7931E;
+  --accent-dim: #D97D18;
+  --shadow: #1A0F0A;
+  --shadow-light: #2A1F1A;
+  --shadow-lighter: #3A2F2A;
+}
+*/
+
+/* ------------------------------------------------
+   TEMA 4: ICE BLUE (Arctic)
+   ------------------------------------------------ */
+/*
+:root {
+  --electric: #00D4FF;
+  --electric-dim: #00A8CC;
+  --accent: #7EE8FA;
+  --accent-dim: #5BC3D5;
+  --shadow: #0A1520;
+  --shadow-light: #1A2530;
+  --shadow-lighter: #2A3540;
+}
+*/
+
+/* ------------------------------------------------
+   TEMA 5: BLOOD RED (Aggressive)
+   ------------------------------------------------ */
+/*
+:root {
+  --electric: #FF0844;
+  --electric-dim: #CC0636;
+  --accent: #FFB800;
+  --accent-dim: #CC9300;
+  --shadow: #1A0308;
+  --shadow-light: #2A1318;
+  --shadow-lighter: #3A2328;
+}
+*/
+
+/* ------------------------------------------------
+   PERSONALIZACIÓN DE TIPOGRAFÍA
+   ------------------------------------------------ */
+
+/* Ejemplo 1: Sans-serif moderno */
+/*
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Fira+Code:wght@400;600&display=swap');
+
+:root {
+  --font-display: 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --font-mono: 'Fira Code', monospace;
+}
+*/
+
+/* Ejemplo 2: Serif editorial */
+/*
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;600&display=swap');
+
+:root {
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+*/
+
+/* Ejemplo 3: Condensed brutal */
+/*
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Roboto+Condensed:wght@400;700&family=Source+Code+Pro:wght@400;600&display=swap');
+
+:root {
+  --font-display: 'Oswald', sans-serif;
+  --font-body: 'Roboto Condensed', sans-serif;
+  --font-mono: 'Source Code Pro', monospace;
+}
+*/
+
+/* ------------------------------------------------
+   PERSONALIZACIÓN DE ESPACIADO
+   ------------------------------------------------ */
+
+/* Espaciado compacto (para contenido denso) */
+/*
+:root {
+  --space-xs: 0.375rem;
+  --space-sm: 0.75rem;
+  --space-md: 1.5rem;
+  --space-lg: 3rem;
+  --space-xl: 4.5rem;
+  --space-2xl: 6rem;
+}
+*/
+
+/* Espaciado amplio (para diseño respirable) */
+/*
+:root {
+  --space-xs: 0.75rem;
+  --space-sm: 1.5rem;
+  --space-md: 3rem;
+  --space-lg: 6rem;
+  --space-xl: 9rem;
+  --space-2xl: 12rem;
+}
+*/
+
+/* ------------------------------------------------
+   MODIFICACIONES RÁPIDAS DE COMPONENTES
+   ------------------------------------------------ */
+
+/* Hero: Cambiar altura mínima */
+/*
+.hero {
+  min-height: 80vh;
+}
+*/
+
+/* Botones: Estilo pill (redondeados) */
+/*
+.btn {
+  border-radius: 50px;
+}
+*/
+
+/* Cards: Más redondeadas */
+/*
+.feature-card,
+.testimonial-card,
+.stat-card {
+  border-radius: 24px;
+}
+*/
+
+/* Animaciones: Velocidad más rápida */
+/*
+:root {
+  --transition-fast: 0.1s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+*/
+
+/* Animaciones: Más lento y dramático */
+/*
+:root {
+  --transition-fast: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+*/
